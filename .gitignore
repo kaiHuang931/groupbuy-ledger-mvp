@@ -1,0 +1,29 @@
+# .NET build outputs
+bin/
+obj/
+out/
+*.user
+*.suo
+*.cache
+
+# Local SQLite databases & journals
+*.db
+*.db-shm
+*.db-wal
+
+# Environment secrets (NEVER commit real secrets)
+.env
+.env.local
+.env.*.local
+appsettings.Local.json
+
+# Test results & coverage
+TestResults/
+coverage/
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
